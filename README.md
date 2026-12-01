@@ -2,8 +2,13 @@
 
 A comprehensive Infrastructure as Code repository for provisioning, configuring, and managing lightweight Kubernetes clusters using **k3s** and **Terraform**.
 
-[![Terraform](https://img.shields.io/badge/Terraform-1.0+-844FFF?logo=terraform&logoColor=white)](https://www.terraform.io/)
-[![k3s](https://img.shields.io/badge/k3s-Lightweight%20Kubernetes-FFC61C?logo=kubernetes&logoColor=white)](https://k3s.io)
+[![Terraform](https://img.shields.io/badge/Terraform-1.17.2+-844FFF?logo=terraform&logoColor=white)](https://www.terraform.io/)
+[![k3s](https://img.shields.io/badge/k3s-1.37.1+-FFC61C?logo=kubernetes&logoColor=white)](https://k3s.io)
+[![Go](https://img.shields.io/badge/go-1.26.8+-%2300ADD8?logo=go&logoColor=white)](https://go.dev/)
+[![Git](https://img.shields.io/badge/git-2.43.0+-F1502F?logo=git&logoColor=orange)](https://git-scm.com/)
+[![Bash](https://img.shields.io/badge/Bash-5.2.21+-121011?logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
+
+[![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Overview
